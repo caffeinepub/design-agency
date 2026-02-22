@@ -1,0 +1,99 @@
+{
+  "kind": "build_request",
+  "title": "Create modern business website for digital design agency",
+  "projectName": "Design Agency",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Implement a minimal layout design with ample whitespace, clean lines, and focused content areas that emphasize simplicity and elegance",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "minimal layout"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Layout uses generous whitespace between sections",
+        "Content is organized in clear, uncluttered sections",
+        "Navigation is simple and unobtrusive",
+        "Overall design follows minimalist principles"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Apply bold typography throughout the website with strong font weights, large headings, and impactful text hierarchy that creates visual interest",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "bold typography"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Headings use bold or extra-bold font weights",
+        "Font sizes create clear visual hierarchy",
+        "Typography is the primary design element",
+        "Text is readable and impactful"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Create a portfolio section that showcases design work with project cards or tiles, including project images, titles, and brief descriptions",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "portfolio section"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Portfolio section displays multiple design projects",
+        "Each project shows an image, title, and description",
+        "Projects are organized in a grid or card layout",
+        "Section is visually distinct and easy to navigate"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Design a cohesive visual theme with a sophisticated monochromatic or warm earth-tone color palette, elegant sans-serif typography, and a refined aesthetic that conveys professionalism and creativity suitable for a design agency",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Color scheme is cohesive and professional",
+        "Typography choices reflect modern design trends",
+        "Overall aesthetic communicates creativity and expertise",
+        "Visual style is consistent across all sections"
+      ]
+    }
+  ],
+  "constraints": [],
+  "nonGoals": [
+    "Blog or content management system",
+    "E-commerce functionality",
+    "Client login or authentication",
+    "Contact form with backend processing",
+    "Multi-page routing beyond single-page sections"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Hero background with abstract geometric shapes in neutral tones (hero-bg.dim_1920x800.png)",
+      "Portfolio project showcase image 1 - modern website design mockup (portfolio-1.dim_800x600.png)",
+      "Portfolio project showcase image 2 - branding identity design (portfolio-2.dim_800x600.png)",
+      "Portfolio project showcase image 3 - mobile app interface design (portfolio-3.dim_800x600.png)",
+      "Portfolio project showcase image 4 - editorial design layout (portfolio-4.dim_800x600.png)"
+    ],
+    "edits": []
+  }
+}

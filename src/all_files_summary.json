@@ -1,0 +1,20 @@
+{
+  "backend/main.mo": "Empty Motoko actor with no functionality; backend is not used for this static design agency website.",
+  "feature_evidence.json": "Feature evidence report documenting implementation of minimal layout design, bold typography, portfolio section, and cohesive visual theme with high confidence across multiple frontend files.",
+  "frontend-file-summaries.txt": "JSON-formatted summaries of all frontend source files describing their purpose and functionality in the design agency website.",
+  "frontend/index.css": "Tailwind CSS configuration with OKLCH color variables for light and dark themes, defining a monochromatic color palette for the design system.",
+  "frontend/index.html": "HTML entry point with root div and module script reference to main.tsx for the React application.",
+  "frontend/src/App.tsx": "Main React component composing the single-page layout with Navigation, Hero, Portfolio, and Footer sections.",
+  "frontend/src/components/Footer.tsx": "Footer component with contact information, social media links (Instagram, LinkedIn, X), and attribution including caffeine.ai branding.",
+  "frontend/src/components/Hero.tsx": "Hero section with large bold typography, background image with gradient overlay, and call-to-action button that scrolls to portfolio.",
+  "frontend/src/components/Navigation.tsx": "Fixed navigation bar with scroll-based styling changes and smooth scroll functionality to hero, portfolio, and contact sections.",
+  "frontend/src/components/Portfolio.tsx": "Portfolio section displaying a grid of four project cards with titles, descriptions, and introductory text about selected work.",
+  "frontend/src/components/ProjectCard.tsx": "Reusable project card component with hover effects, image zoom, category label, title, and description for portfolio items.",
+  "frontend/src/hooks/useActor.ts": "React hook for managing ICP actor instances with authentication support, handling identity changes and query invalidation.",
+  "frontend/src/hooks/useInternetIdentity.ts": "React context and hook for Internet Identity authentication, managing login state, identity storage, and AuthClient lifecycle.",
+  "frontend/src/hooks/useQueries.ts": "Intentionally empty file as no backend queries are needed for this static design agency website.",
+  "frontend/src/index.css": "Global CSS file that imports Google Fonts (Playfair Display and Inter), configures Tailwind CSS, and defines CSS custom properties for light/dark theme colors using OKLCH color space with design tokens for backgrounds, foregrounds, borders, and chart colors.",
+  "frontend/src/main.tsx": "Application entry point that renders the React app with QueryClient for data fetching and InternetIdentityProvider for authentication, mounting to the root DOM element.",
+  "frontend/tailwind.config.js": "Tailwind CSS configuration that extends the default theme with custom OKLCH colors mapped to CSS variables, custom font families (Playfair Display and Inter), border radius utilities, animations, and includes typography and container query plugins.",
+  "project_state.json": "Project metadata file defining a digital design agency website with minimal layout, bold typography, and portfolio section features, including image requirements for hero background and four portfolio showcase images."
+}
